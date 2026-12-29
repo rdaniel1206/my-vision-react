@@ -1,16 +1,77 @@
-# React + Vite
+# MY VISION – Personal Goals & Productivity Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal productivity dashboard designed to help you organise your goals, track daily progress, collect inspiration and manage your everyday tasks — all in one place.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard:** View your goals and overall progress.
+- **Goal Management:** Add, track, complete and delete personal goals.
+- **Vision Board:** Upload and organise inspirational images.
+- **Daily Career Streak:** Track your daily learning consistency.
+- **Weekly Activity:** Monitor your weekly progress.
+- **Daily Planner:** Organise tasks and schedule them by time.
+- **My Notes:** Save your ideas, plans and important notes.
+- **Settings:** Manage your profile and preferences.
+- **Local Storage:** Automatically save your information in your browser.
+- **Responsive Design:** Use the application on desktop and mobile screens.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
+- Lucide React
+- HTML5
+- CSS3
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rdaniel1206/my-vision-react.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd my-vision-react
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## 💾 Data Storage
+
+MY VISION currently uses browser Local Storage to save goals, notes, planner tasks and other information.
+
+**Note:** Data is stored locally in the browser. It does not automatically synchronise between different devices or browsers.
+
+## 👨‍💻 Developer
+
+**Rufus Daniel Paul**
+
+- GitHub: [@rdaniel1206](https://github.com/rdaniel1206)
+
+## 📌 Project Status
+
+Version 1.0.0 – Initial Release
+
+---
+
+*Your dreams. Your goals. Your journey.*
